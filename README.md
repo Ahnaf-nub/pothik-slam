@@ -5,7 +5,7 @@
 # Pothik
 
 A tracked robot that maps rooms with a 2D LiDAR using Google Cartographer on ROS 2. Scan matching only, no wheel encoders.
-```
+```stl
 solid Mesh
   facet normal -0.000000 0.000000 -1.000000
     outer loop
