@@ -2,6 +2,7 @@
 <p align="center">
   <img src="banner.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
 </p>
+
 ## What it does
 
 Pothik is a small tracked robot (a modified SMARS chassis) that builds a 2D map of the room it drives in.
