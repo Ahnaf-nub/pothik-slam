@@ -1,4 +1,4 @@
-<img width="836" height="494" alt="image" src="https://github.com/user-attachments/assets/1e7ba8a8-6cf9-428a-9bc2-caa538d168cc" /># Pothik
+# Pothik
 <p align="center">
   <img src="banner.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
 </p>
