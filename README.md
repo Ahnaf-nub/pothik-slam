@@ -1,4 +1,4 @@
-# Pothik
+<img width="836" height="494" alt="image" src="https://github.com/user-attachments/assets/1e7ba8a8-6cf9-428a-9bc2-caa538d168cc" /># Pothik
 <p align="center">
   <img src="banner.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
 </p>
@@ -11,6 +11,8 @@ Pothik is a small tracked robot (a modified SMARS chassis) that builds a 2D map 
 - **Driving:** a LiDAR-based explorer steers toward the most open direction and turns in place when blocked. The HC-SR04 sonar is an emergency stop.
 - **Hardware:** Raspberry Pi 4 runs ROS 2, and a Renesas RA4M1 (Arduino Uno R4 Minima) reads the IMU and sonar and drives the motors over USB serial.
 - **Viewing:** the Pi streams the map, scan and robot model to Foxglove Studio over WebSocket.
+## Circuit Diagram
+<img width="1800" height="1257" alt="wiring" src="https://github.com/user-attachments/assets/dacab05d-5808-4856-b06d-298518f93fd8" />
 
 ## Roadmap
 
