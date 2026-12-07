@@ -1,8 +1,24 @@
+# Pothik
 <p align="center">
   <img src="banner.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
 </p>
+## What it does
 
-# Pothik
+Pothik is a small tracked robot (a modified SMARS chassis) that builds a 2D map of the room it drives in.
+
+- **Mapping:** Google Cartographer 2D SLAM on ROS 2, using only the LD06 LiDAR and an LSM6DS3 IMU. There are no wheel encoders, so the position comes from scan matching.
+- **Driving:** a LiDAR-based explorer steers toward the most open direction and turns in place when blocked. The HC-SR04 sonar is an emergency stop.
+- **Hardware:** Raspberry Pi 4 runs ROS 2, and a Renesas RA4M1 (Arduino Uno R4 Minima) reads the IMU and sonar and drives the motors over USB serial.
+- **Viewing:** the Pi streams the map, scan and robot model to Foxglove Studio over WebSocket.
+
+## Roadmap
+
+- Heading hold and exact turns using the IMU and the Cartographer pose
+- Person detection with the Pi camera, confirming LiDAR targets
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/99a0188f-c3c7-4985-8c2b-fe2c42591246" />
+
+*Pothik in Foxglove: the robot model sits inside the map Cartographer is building. The colored dots are the live LD06 LiDAR scan, and the grayscale grid is the occupancy map (white = free, black = walls).*
 
 A tracked robot that maps rooms with a 2D LiDAR using Google Cartographer on ROS 2. Scan matching only, no wheel encoders.
 ```stl
