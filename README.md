@@ -12,14 +12,14 @@ Pothik is a small tracked robot (a modified SMARS chassis) that builds a 2D map 
 - **Hardware:** Raspberry Pi 4 runs ROS 2, and a Renesas RA4M1 (Arduino Uno R4 Minima) reads the IMU and sonar and drives the motors over USB serial.
 - **Viewing:** the Pi streams the map, scan and robot model to Foxglove Studio over WebSocket.
 ## Circuit Diagram
-<img width="1800" height="1257" alt="wiring" src="https://github.com/user-attachments/assets/dacab05d-5808-4856-b06d-298518f93fd8" />
+<img width="1900" height="1150" alt="wiring" src="https://github.com/user-attachments/assets/8391f6ab-24ba-4cde-83da-b77040f5618b" />
 
 ## Roadmap
 
 - Heading hold and exact turns using the IMU and the Cartographer pose
 - Person detection with the Pi camera, confirming LiDAR targets
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/99a0188f-c3c7-4985-8c2b-fe2c42591246" />
+<img width="1366" height="768" alt="Screenshot (189)" src="https://github.com/user-attachments/assets/b1525d62-d04b-4bad-91ae-394faa153298" />
 
 *Pothik in Foxglove: the robot model sits inside the map Cartographer is building. The colored dots are the live LD06 LiDAR scan, and the grayscale grid is the occupancy map (white = free, black = walls).*
 
