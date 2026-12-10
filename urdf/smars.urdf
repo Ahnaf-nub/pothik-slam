@@ -1,0 +1,30 @@
+python3 - << 'EOF'
+import os, re
+p = os.path.expanduser('~/smars.urdf')
+s = open(p).read()
+
+new_link = '''<link name="base_laser">
+    <!-- LD06: 38.59 x 38.59 x 33.5 mm. Frame origin = rotation center at the scan plane
+         (about 23.5 mm above the bottom, estimated). Front = +x. -->
+    <visual><origin xyz="0 0 -0.01775"/><geometry><box size="0.03859 0.03859 0.0115"/></geometry><material name="lidar_dark"/></visual>
+    <visual><origin xyz="0 0 -0.0010"/><geometry><cylinder radius="0.0175" length="0.0220"/></geometry><material name="lidar_head"/></visual>
+    <visual><origin xyz="0 0 0"/><geometry><cylinder radius="0.0178" length="0.0070"/></geometry><material name="lidar_window"/></visual>
+    <visual><origin xyz="-0.0213 0 -0.0180"/><geometry><box size="0.004 0.012 0.006"/></geometry><material name="lidar_conn"/></visual>
+    <visual><origin xyz="0.0187 0 -0.0110"/><geometry><box size="0.004 0.010 0.002"/></geometry><material name="lidar_marker"/></visual>
+  </link>'''
+s, n = re.subn(r'<link name="base_laser">.*?</link>', lambda m: new_link, s, flags=re.S)
+assert n == 1, 'base_laser link not found exactly once'
+
+mats = '''  <material name="lidar_dark"><color rgba="0.10 0.10 0.11 1"/></material>
+  <material name="lidar_head"><color rgba="0.03 0.03 0.035 1"/></material>
+  <material name="lidar_window"><color rgba="0.22 0.24 0.30 1"/></material>
+  <material name="lidar_conn"><color rgba="0.92 0.92 0.88 1"/></material>
+  <material name="lidar_marker"><color rgba="0.90 0.35 0.10 1"/></material>
+'''
+if 'lidar_dark' not in s:
+    s = s.replace('<robot name="smars">\n', '<robot name="smars">\n' + mats, 1)
+open(p, 'w').write(s)
+print('patched OK')
+EOF
+source /opt/ros/lyrical/setup.bash
+check_urdf ~/smars.urdf
