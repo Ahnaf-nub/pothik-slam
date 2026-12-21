@@ -1,6 +1,6 @@
 # Pothik
 <p align="center">
-  <img src="banner.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
+  <img src="bann.png" alt="Pothik: a tracked LiDAR SLAM robot" width="100%">
 </p>
 
 ## What it does
