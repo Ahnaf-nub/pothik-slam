@@ -12,7 +12,7 @@ Pothik is a small tracked robot (a modified SMARS chassis) that builds a 2D map 
 - **Hardware:** Raspberry Pi 4 runs ROS 2, and a Renesas RA4M1 (Arduino Uno R4 Minima) reads the IMU and sonar and drives the motors over USB serial.
 - **Viewing:** the Pi streams the map, scan and robot model to Foxglove Studio over WebSocket.
 ## Circuit Diagram
-<img width="1900" height="1150" alt="wiring" src="https://github.com/user-attachments/assets/8391f6ab-24ba-4cde-83da-b77040f5618b" />
+<img width="1900" height="1190" alt="wiring" src="https://github.com/user-attachments/assets/6de86236-a61d-43e7-9cd1-d98730ac91f1" />
 
 ## Roadmap
 
